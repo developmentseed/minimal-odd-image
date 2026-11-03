@@ -24,4 +24,3 @@ dependencies:
   - jupyter-resource-usage
   - jupyter-vscode-proxy
   - gh-scoped-creds
-
